@@ -31,7 +31,7 @@ It uses **Miniconda** for environment management.
 
 ```bash
 # Clone repo
-git clone https://github.com/your-username/cyber-llm-docker.git
+git clone https://github.com/ankitkushwaha90/cyber-llm-docker.git
 cd cyber-llm-docker
 ```
 
